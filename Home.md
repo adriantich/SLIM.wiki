@@ -4,33 +4,33 @@ In these pages you will find tutorials for beginners and programmers and details
 
 ## Tutorials
 * Start with SLIM (In progress)
-* [How to write a module](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/How-to-write-a-new-module)
+* [How to write a module](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module)
 
 ## List of the modules:
 
 ### ASVs inference / OTUs clustering
-  * [DADA2](https://github.com/trtcrd/SLIM/wiki/DADA2)
+  * [DADA2](https://github.com/adriantich/SLIM/wiki/DADA2)
 ### Demultiplexers
-  * [Double Tag Demultiplexing (DTD)](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Double-Tag-Demultiplexing-(DTD))
+  * [Double Tag Demultiplexing (DTD)](https://github.com/adriantich/SLIM/wiki/Double-Tag-Demultiplexing-(DTD))
 ### Paired-end joiners
-  * [Pandaseq joining](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Pandaseq-module)
-  * [Casper](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Casper)
-  * [Mergepair vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Mergepair-vsearch)
+  * [Pandaseq joining](https://github.com/adriantich/SLIM/wiki/Pandaseq-module)
+  * [Casper](https://github.com/adriantich/SLIM/wiki/Casper)
+  * [Mergepair vsearch](https://github.com/adriantich/SLIM/wiki/Mergepair-vsearch)
 ### Chimeras
-  * [Chimera Vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Chimera-Vsearch)
+  * [Chimera Vsearch](https://github.com/adriantich/SLIM/wiki/Chimera-Vsearch)
 ### Clustering
   * Clustering vsearch
-  * [SWARM v2](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Swarm-module)
+  * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
 ### Post-clustering
-  * [LULU post clustering](https://github.com/trtcrd/SLIM/wiki/LULU-post-clustering-module)
+  * [LULU post clustering](https://github.com/adriantich/SLIM/wiki/LULU-post-clustering-module)
 ### Assignment
-  * [fasta - vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-assignment---Vsearch)
-  * [OTU table - vsearch](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/OTU-table-assignment-Vsearch)
-  * [OTU/ASV table - IDTAXA](https://github.com/trtcrd/SLIM/wiki/OTU---IDTAXA-classifier)
-  * [FASTA - IDTAXA](https://github.com/trtcrd/SLIM/wiki/FASTA-IDTAXA-classifier)
+  * [fasta - vsearch](https://github.com/adriantich/SLIM/wiki/Fasta-assignment---Vsearch)
+  * [OTU table - vsearch](https://github.com/adriantich/SLIM/wiki/OTU-table-assignment-Vsearch)
+  * [OTU/ASV table - IDTAXA](https://github.com/adriantich/SLIM/wiki/OTU---IDTAXA-classifier)
+  * [FASTA - IDTAXA](https://github.com/adriantich/SLIM/wiki/FASTA-IDTAXA-classifier)
 ### Utils
-  * [Dereplication](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/Fasta-dereplication)
+  * [Dereplication](https://github.com/adriantich/SLIM/wiki/Fasta-dereplication)
   * Basic FASTA filtering
-  * [Basic OTU filtering](https://github.com/yoann-dufresne/amplicon_pipeline/wiki/OTU-filtering)
+  * [Basic OTU filtering](https://github.com/adriantich/SLIM/wiki/OTU-filtering)
   * FASTA merging
   * FASTQ to FASTA
