@@ -8,6 +8,8 @@ In these pages you will find tutorials for beginners and programmers and details
 
 ## List of the modules:
 
+### Full pipeline
+  * [ASHURE](https://github.com/adriantich/SLIM/wiki/ashure)
 ### ASVs inference / OTUs clustering
   * [DADA2](https://github.com/adriantich/SLIM/wiki/DADA2)
 ### Demultiplexers
