@@ -20,7 +20,7 @@ This steps are mentioned in Optional inputs as to which they are referred to.
 * [Metadata file](https://github.com/nunofonseca/msi/blob/master/tests/metadata/metadata1.tsv). click to see example. 
 
 #### Optional inputs
-* Blast refdb (fasta file). (E)
+* Blast refdb (fasta file). If not given, blast doesn't run. (E)
 
 * Cluster minimum reads. (C)
 
