@@ -16,7 +16,14 @@ It runs the following steps:
 ### Main inputs
 * The fastq files to process. To be able to select multiple fastq at the same time, the shared pattern is needed. However, to have create such option, upload a tar.gz file with all the fasta files to process compressed in it.
 
-* Primers file.
+* Primers file (csv file). The expected structure of the primer csv must have the following columns:
+
+    [fwd_id,fwd_sequence,rev_id,rev_sequence]
+
+    fwd_id  = name of forward primer
+    fwd_seq = sequence of forward primer
+    rev_id = name of reverse primer
+    rev_seq = sequence of reverse primer
 
 ### Main outputs
 * Consensus sequences.
