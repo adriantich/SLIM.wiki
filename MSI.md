@@ -12,6 +12,18 @@ MSI module runs the MSI pipeline which clusters and classify sequences. Sequence
 
 * Cluster minimum reads
 
+* Cdhit clsuter threshold
+
+* Primer max error
+
+* Reads lengths
+
+* Minimum phred score
+
+* Minimum mapped fraction of reads to be included in cluster
+
+* Minimum aligned fraction of read to be included in cluster:
+
 ### Output
 
 ## References
