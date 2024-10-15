@@ -1,4 +1,16 @@
-MSI module runs the MSI pipeline which clusters and classify sequences. Sequence alignment is done using BLAST against a database that has to be provided.
+MSI module runs the MSI pipeline which clusters and classify sequences. Sequence alignment is done using BLAST against a database that has to be provided. The pipeline is divided in five steps as follows:
+
+A. Preprocess
+
+B. Polish
+
+C. Cluster
+
+D. Primer processing
+
+E. Classification
+
+This steps are mentioned in Optional inputs as to which they are referred to.
 
 ## Module interactions
 
@@ -8,7 +20,7 @@ MSI module runs the MSI pipeline which clusters and classify sequences. Sequence
 * Metadata file
 
 #### Optional inputs
-* Blast refdb.
+* Blast refdb. (E)
 
 * Cluster minimum reads
 
@@ -27,3 +39,4 @@ MSI module runs the MSI pipeline which clusters and classify sequences. Sequence
 ### Output
 
 ## References
+* MSI repository: https://github.com/nunofonseca/msi?tab=readme-ov-file
