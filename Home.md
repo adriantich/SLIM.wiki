@@ -24,6 +24,7 @@ In these pages you will find tutorials for beginners and programmers and details
 ### Clustering
   * Clustering vsearch
   * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
+  * [SWARM v3](https://github.com/adriantich/SLIM/wiki/SWARM3-Module)
 ### Post-clustering
   * [LULU post clustering](https://github.com/adriantich/SLIM/wiki/LULU-post-clustering-module)
 ### Assignment
