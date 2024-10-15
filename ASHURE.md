@@ -31,3 +31,8 @@ It runs the following steps:
 * Trimmed Consensus sequences. This is the Consensus sequences without the primers.
 
 * Cluster center sequences.
+
+## References
+
+* ASHURE repository: https://github.com/BBaloglu/ASHURE
+* ASHURE publication: https://besjournals.onlinelibrary.wiley.com/doi/10.1111/2041-210X.13561
