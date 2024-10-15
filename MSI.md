@@ -1,4 +1,4 @@
-MSI module runs the MSI pipeline which clusters and classify sequences. Sequence alignment is done using BLAST against a database that has to be provided. The pipeline is divided in five steps as follows:
+MSI module runs the MSI pipeline which clusters and classify sequences. Clustering is performed with cd-hit and sequence alignment is done using BLAST against a database that has to be provided. The pipeline is divided in five steps as follows:
 
 A. Preprocess
 
@@ -20,21 +20,21 @@ This steps are mentioned in Optional inputs as to which they are referred to.
 * Metadata file
 
 #### Optional inputs
-* Blast refdb. (E)
+* Blast refdb (fasta file). (E)
 
-* Cluster minimum reads
+* Cluster minimum reads. (C)
 
-* Cdhit clsuter threshold
+* Cd-hit clsuter threshold. (C)
 
-* Primer max error
+* Primer max error. (D)
 
-* Reads lengths
+* Reads lengths. (A)
 
-* Minimum phred score
+* Minimum phred score. (A)
 
-* Minimum mapped fraction of reads to be included in cluster
+* Minimum mapped fraction of reads to be included in cluster. (C)
 
-* Minimum aligned fraction of read to be included in cluster:
+* Minimum aligned fraction of read to be included in cluster. (C)
 
 ### Output
 
