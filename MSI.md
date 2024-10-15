@@ -17,7 +17,7 @@ This steps are mentioned in Optional inputs as to which they are referred to.
 ### Main inputs
 * Input fastq file
 
-* Metadata file
+* [Metadata file](https://github.com/nunofonseca/msi/blob/master/tests/metadata/metadata1.tsv). click to see example. 
 
 #### Optional inputs
 * Blast refdb (fasta file). (E)
@@ -37,6 +37,15 @@ This steps are mentioned in Optional inputs as to which they are referred to.
 * Minimum aligned fraction of read to be included in cluster. (C)
 
 ### Output
+* bin.tsv (can only be downloaded if running Blast)
+
+* binres.tsv (can only be downloaded if running Blast)
+
+* results.fasta
+
+* results.tsv
+
+* running.stats.tsv
 
 ## References
 * MSI repository: https://github.com/nunofonseca/msi?tab=readme-ov-file
