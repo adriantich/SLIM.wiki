@@ -20,9 +20,9 @@ It runs the following steps:
 
     [fwd_id,fwd_sequence,rev_id,rev_sequence]
 
-    fwd_id  = name of forward primer
-    fwd_seq = sequence of forward primer
-    rev_id = name of reverse primer
+    fwd_id  = name of forward primer; 
+    fwd_seq = sequence of forward primer; 
+    rev_id = name of reverse primer; 
     rev_seq = sequence of reverse primer
 
 ### Main outputs
