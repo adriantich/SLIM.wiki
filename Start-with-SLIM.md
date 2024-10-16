@@ -25,6 +25,9 @@ In SLIM a Module is referred to a unit of processes that can be run on your data
 At the beginning, when you type in your browser the address to the port in that give you access to SLIM, you will be sending a request to start a session. In response, the client will show you a web page like this:
 ![](https://github.com/adriantich/SLIM/blob/master/tutos/slim_webpage.png)
 You will see that the link address has also changed and now it has a token in it. Keep this link so it will be the one that will bring you to your session.
+
     i.e.
+
     from: http://localhost:8080
+
     to: http://localhost:8080/?token=GxgG6vSsdgrNzYBJ7b99CsvDhmWM7C
