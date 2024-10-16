@@ -3,7 +3,7 @@
 In these pages you will find tutorials for beginners and programmers and details on each module.
 
 ## Tutorials
-* Start with SLIM (In progress)
+* [Start with SLIM](https://github.com/adriantich/SLIM/wiki/Start-with-SLIM) (In progress)
 * [How to write a module](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module)
 
 ## List of the modules:
