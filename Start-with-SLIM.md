@@ -31,3 +31,5 @@ You will see that the link address has also changed and now it has a token in it
     from: http://localhost:8080
 
     to: http://localhost:8080/?token=GxgG6vSsdgrNzYBJ7b99CsvDhmWM7C
+
+### Upload data
