@@ -19,3 +19,7 @@ SLIM follows this philosophy: you will upload your initial data, then you will s
 ## What is a Module
 
 In SLIM a Module is referred to a unit of processes that can be run on your data. These Modules can be single software based of multiple processes including different software and/or formatting of your data. As User you will see these Modules as boxes with some fields to fill or select to specify the inputs, outputs and options. You can open many modules in the same session but be aware that these will run in order and it is very important that a Module have as input data that will be available once it starts. That means that if a Module requires a fasta file as input, this must be uploaded by the user or will be an output of previous Modules. In addition, is important a good design of your pipeline for an efficient processing of your data. i.e. If you want to run a dereplication of sequences and a taxonomic assignment, it is better to do it in this order, on the contrary a sequence repeated maybe thousands of times will be compared to the database for each copy while it could be done just one time for unique sequence.
+
+## What will happen when you use SLIM
+### Start a session
+At the beginning, when you type in your browser the address to the port in that give you access to SLIM, you will send a request to start a session. The in response, the client will show you a web page like this:
