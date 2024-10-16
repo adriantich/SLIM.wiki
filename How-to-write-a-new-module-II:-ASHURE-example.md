@@ -50,6 +50,58 @@ else
 	echo "ASHURE is already there..."
 fi
 ```
+That will download ASHURE and spoa if they are not already downloaded.
+
+* [Dockerfile](https://github.com/adriantich/SLIM/blob/master/Dockerfile):
+This file will be used by Docker or podman to build the container and will have the instructions to install the software required. This part can be the most tricky due to dependency conflicts or errors that scape from my knowledge that somehow have been solved trying to build the container again. Internet connection maybe? I did:
+```
+# ----- install conda ----- #
+# RUN curl -O https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh
+COPY lib/miniconda /app/lib/miniconda
+RUN bash /app/lib/miniconda/miniconda.sh -b
+# RUN rm Miniconda3-latest-Linux-x86_64.sh
+ENV PATH="/root/miniconda3/bin:${PATH}"
+# RUN conda update conda
+```
+This will install conda. Be aware that the first line commented was changed by incorporing the miniconda installer in SLIM repository to ensure the version. If changed, the other software should be checked for compatibility. Also be awared that due to Anaconda fee program, this will be changed by miniforge at some point.
+
+```
+# ----- install ASHURE ----- #
+COPY lib/ASHURE /app/lib/ASHURE
+RUN conda create -n ashure python=3.9 -y
+# minimap2 has been installed with msi and its located at /app/lib/msi/bin/minimap2
+# RUN /bin/bash -c "source activate ashure && \
+# 	/app/lib/msi/bin/minimap2"
+# install cmake and git in ashure environment
+RUN /bin/bash -c "source activate ashure && \
+conda install -c conda-forge cmake git -y"
+# install spoa
+RUN /bin/bash -c "source activate ashure && \
+	cd /app/lib/ASHURE/spoa && \
+	cmake -B build -DCMAKE_BUILD_TYPE=Release && \
+	make -C build && cd /app"
+# install python modules for ASHURE
+	# due to a deprecation error, pandas need to be previous to 1.4.0
+RUN /bin/bash -c "source activate ashure && \
+	pip install pandas==1.3.3 && \
+	pip install scikit-learn && \
+	pip install hdbscan &&\
+	pip install numpy==1.26.4"
+# install ashure
+RUN /bin/bash -c "source activate ashure && \
+	cd /app/lib/ASHURE && \
+	chmod +x src/ashure.py && \
+	src/ashure.py run -h && cd /app"
+# check if ashure commands are working
+RUN /bin/bash -c "source activate ashure && \
+	/app/lib/ASHURE/src/ashure.py prfg -h && \
+	/app/lib/ASHURE/src/ashure.py fgs -h && \
+	/app/lib/ASHURE/src/ashure.py msa -h && \
+	/app/lib/ASHURE/src/ashure.py fpmr -h"
+```
+This will install all the dependencies and ASHURE within the "ashure" conda environment. Thus I will need to activate the environment when calling the program.
+
+
 
 
 # Running part
