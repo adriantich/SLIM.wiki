@@ -101,6 +101,22 @@ RUN /bin/bash -c "source activate ashure && \
 ```
 This will install all the dependencies and ASHURE within the "ashure" conda environment. Thus I will need to activate the environment when calling the program.
 
+# Check installation
+Once you think that everything is working is time to check that it is indeed. In this case I will explain how to do it with podman as it is the default for the [start_slim.sh](https://github.com/adriantich/SLIM/blob/master/start_slim_v0.6.2.sh).
+
+Build the container by using the [start_slim.sh](https://github.com/adriantich/SLIM/blob/master/start_slim_v0.6.2.sh) script:
+```
+>bash start_slim_v0.6.2.sh
+```
+Once it finishes without errors, the container should be running. Then run:
+```
+>podman ps
+CONTAINER ID  IMAGE                  COMMAND     CREATED       STATUS           PORTS                 NAMES
+89b89fd2cfcf  localhost/slim:latest  npm start   33 hours ago  Up 33 hours ago  0.0.0.0:8080->80/tcp  goofy_nobel
+```
+Here the container name is goofy_nobel. We can use this to enter the container from the server:
+```
+
 
 
 
