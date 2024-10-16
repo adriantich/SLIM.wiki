@@ -35,7 +35,7 @@ You will see that the link address has also changed and now it has a token in it
 ### Upload data
 When you have started a session in SLIM, in the server side (see this as the computer that really is doing the hard work) a folder will be created. For the generic user this may seem unimportant, but for Module developers this might be useful. You can access to this folder from the server side using docker or podman exec (see podman documentation). 
 
-The files uploaded in SLIM can be called in Modules separately, however, _*when you want to run multiple files together*_, you may need a "joker". This joker is a regular expression which have the common part of the names of the files and an "*" for the unshared part:
+The files uploaded in SLIM can be called in Modules separately, however, __*when you want to run multiple files together*__, you may need a "joker". This joker is a regular expression which have the common part of the names of the files and an "*" for the unshared part:
 
     files: file_a.txt file_b.txt
 
