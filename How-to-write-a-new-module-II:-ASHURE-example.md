@@ -116,7 +116,40 @@ CONTAINER ID  IMAGE                  COMMAND     CREATED       STATUS           
 ```
 Here the container name is goofy_nobel. We can use this to enter the container from the server:
 ```
+podman exec -i  goofy_nobel -t /bash
+```
+And once inside we can try to run ashure, by activating the environment and executing the help of the program.
+```
+# export paths
+>export PATH=$PATH:/root/.local/bin/:
+# export paths to minimap2 and spoa
+>export PATH=$PATH/app/lib/msi/bin/:/app/lib/ASHURE/spoa/build/bin/
+# export paths to ashure
+>export PATH=$PATH/app/lib/ASHURE/src/:
+# activate and run help
+>source activate ashure
+>python3 /app/lib/ASHURE/src/ashure.py -h
+usage: ashure.py [-h] [-spoa SPOA_PATH] [-minimap2 MINIMAP2_PATH] [--low_mem] {run,prfg,fgs,msa,fpmr,clst} ...
 
+aSHuRE: a consensus error correction pipeline for nanopore sequencing
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -spoa SPOA_PATH       path to spoa executable
+  -minimap2 MINIMAP2_PATH
+                        path to minimap2 executable
+  --low_mem             enable optimizations that reduce RAM used
+
+subcommands:
+  {run,prfg,fgs,msa,fpmr,clst}
+    run                 suboptions for running the pipeline
+    prfg                suboptions for pseudo reference generator
+    fgs                 suboptions for repeat fragment finder
+    msa                 suboptions for multi-sequence alignment
+    fpmr                suboptions for matching primers to consensus reads
+    clst                suboptions for clustering
+
+```
 
 
 
