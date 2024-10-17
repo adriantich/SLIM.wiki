@@ -26,6 +26,29 @@ All the inputs will be stored in _params_ and will be used by the server part to
 ### HTML file
 In this file you will need to define the fields for the different input and outputs. It is important to know that the types and classes used are defined in the js files. You can create new ones but the easiest is to find one that fits you in the modules already created and copy them. 
 
+## The Server
+On the server, a series of commands to deal with the parameters introduced by the user in the client will be handled and used to run the main command. Lets see step by step what the [js] file of ashure server does:
+
+First I need to call the requirements and export little information of the module as the name and the category:
+
+```
+const exec = require('child_process').spawn;
+const fs = require('fs');
+
+exports.name = 'ashure';
+exports.multicore = true;
+exports.category = 'Full pipeline';
+```
+Then I start defining the run function that will be the one called when starting the analysis of the module. I need to define the token and the directory in which the analysis will be running in the container in the server. Remember that the token is used to define your session but also will be the name that will be used for the folder corresponding to the session in the server. Finally I need to retrieve the paramaters from config. This is part of the class defined in the client part. Now *options* will have all the input parameters.
+```
+exports.run = function (os, config, callback) {
+	let token = os.token;
+	var options = config.params.params;
+	var directory = '/app/data/' + token + '/';
+```
+
+
+
 # Further comments
 #### Explaining the input_file_text
 The problem that I had with the jokers is that not only they where pointing to a character name but also to a compressed file in the server. This file was produced by the Modules and not when uploading multiple files in one .tar.gz file. What I needed then was only the character string but when the Module handles this string, it replaces the "\*" by "$" and bash do not like such expressions. Then I decided to change the character to one that does not interfere with the bash script and that is why I change it to "€". This character that is not probable to be used in any file name, then is changed back to "\*" to point to multiple files with the joker pattern.
