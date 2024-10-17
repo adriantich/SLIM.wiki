@@ -29,6 +29,7 @@ In this file you will need to define the fields for the different input and outp
 ## The Server
 On the server, a series of commands to deal with the parameters introduced by the user in the client will be handled and used to run the main command. Lets see step by step what the [js] file of ashure server does:
 
+### Requirements
 First I need to call the requirements and export little information of the module as the name and the category:
 
 ```
@@ -39,15 +40,59 @@ exports.name = 'ashure';
 exports.multicore = true;
 exports.category = 'Full pipeline';
 ```
-Then I start defining the run function that will be the one called when starting the analysis of the module. I need to define the token and the directory in which the analysis will be running in the container in the server. Remember that the token is used to define your session but also will be the name that will be used for the folder corresponding to the session in the server. Finally I need to retrieve the paramaters from config. This is part of the class defined in the client part. Now *options* will have all the input parameters.
+### Starting the run function
+Then I start defining the run function that will be the one called when starting the analysis of the module. I need to define the token and the directory in which the analysis will be running in the container in the server. Remember that the token is used to define your session but also will be the name that will be used for the folder corresponding to the session in the server. Finally I need to retrieve the parameters from config. This is part of the class defined in the client part. Now *options* will have all the input parameters.
 ```
 exports.run = function (os, config, callback) {
 	let token = os.token;
 	var options = config.params.params;
 	var directory = '/app/data/' + token + '/';
 ```
+### Defining the command to run
+Within the same run function, once I have all the parameters in the options vatiable, now I can call them to create the options of the command. As I created a bash script that will be called to run the pipeline, I can define the different parameters as desired. Finally I use the exec function to join the program (the bash script) and the commands into child. This child process will be executed in the next step.
+```
+var command = ['-f', config.params.inputs.fastq, // fastq_files
+		'-p', config.params.inputs.primers, // primers
+		'-d', directory, // directory
+		'-m', options.minlength, // min_length
+		'-M', options.maxlength, // max_length
+		'-s', options.clst_csize, // clst_csize
+		'-t', options.clst_th_m, // clst_th_m
+		'-T', options.clst_th_s, // clst_th_s
+		'-N', options.clst_N, // clst_N
+		'-i', options.clst_N_iter, // clst_N_iter
+		'-C', config.params.outputs.cons_file, // cons_file
+		'-c', config.params.outputs.cin_file, // cin_file
+		'-o', config.params.outputs.cout_file]; // cout_file
 
 
+	// Joining
+	console.log('Running optics');
+	console.log('/app/lib/bash_scripts/run_ashure.sh', command.join(' '));
+	fs.appendFileSync(directory + config.log, '--- Command ---\n');
+	fs.appendFileSync(directory + config.log, 'run_ashure ' + command.join(' ') + '\n');
+	fs.appendFileSync(directory + config.log, '--- Exec ---\n');
+	var command_output = '/app/lib/bash_scripts/run_ashure.sh';
+	var child = exec(command_output, command);
+```
+
+### Running the command and closing run function
+To finish the run function I will call the child process and specify the actions for the diffent outputs and errors.
+```
+	child.stdout.on('data', function(data) {
+		fs.appendFileSync(directory + config.params.outputs.assembly, data);
+	});
+	child.stderr.on('data', function(data) {
+		fs.appendFileSync(directory + config.log, data);
+	});
+	child.on('close', function(code) {
+		if (code == 0) {
+			callback(os, null);
+		} else
+			callback(os, "ashure terminate on code " + code);
+	});
+};
+```
 
 # Further comments
 #### Explaining the input_file_text
