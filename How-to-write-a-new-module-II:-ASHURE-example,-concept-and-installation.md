@@ -151,8 +151,3 @@ subcommands:
 
 ```
 
-
-
-# Running part
-I believe that the following part to code is the analysis itself. In this case, as mentioned you can use this configuration file to enter all the parameters. To create such file, preprocess the files and finally run the ASHURE I decided to create a bash script. You can also use R or python and even combine them. 
-You have the 
