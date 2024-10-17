@@ -5,7 +5,8 @@ In these pages you will find tutorials for beginners and programmers and details
 ## Tutorials
 * [Start with SLIM](https://github.com/adriantich/SLIM/wiki/Start-with-SLIM) (In progress)
 * [How to write a module](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module)
-* [How to write a module II: ASHURE example, concept and installation](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module-II:-ASHURE-example,-Module-scripts)
+* [How to write a module II: ASHURE example, concept and installation](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module-II:-ASHURE-example,-concept-and-installation)
+* [How to write a module II: ASHURE example, Module scripts](https://github.com/adriantich/SLIM/wiki/How-to-write-a-new-module-II:-ASHURE-example,-Module-scripts)
 
 ## List of the modules:
 
