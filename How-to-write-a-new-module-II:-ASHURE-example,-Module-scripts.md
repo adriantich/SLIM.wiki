@@ -94,6 +94,54 @@ To finish the run function I will call the child process and specify the actions
 };
 ```
 
+## The Bash script
+Finally, I will explain some tips for the [bash script](https://github.com/adriantich/SLIM/blob/master/lib/bash_scripts/run_ashure.sh). Remember that you can also call a python or a R script. 
+
+The more important comments for this script for ASHURE are the options allowed for the script, the activation of the environment and the analysis itself. You can choose whatever way is preferred to specify the input options but in the present example I used *getopts*:
+```
+while getopts f:p:m:M:d:s:t:T:N:i:C:c:o: flag
+do
+    case "${flag}" in
+	f) fastq_files="${OPTARG}";;
+	p) primers="${OPTARG}";;
+	d) directory="$( cd -P "$( dirname "${OPTARG}" )" >/dev/null 2>&1 && pwd )/$( echo ${OPTARG%\/} | rev | cut -f1 -d '/' | rev )/";;
+	m) min_length="${OPTARG}";;
+	M) max_length="${OPTARG}";;
+  s) clst_csize="${OPTARG}";;
+  t) clst_th_m="${OPTARG}";;
+  T) clst_th_s="${OPTARG}";;
+  N) clst_N="${OPTARG}";;
+  i) clst_N_iter="${OPTARG}";;
+  C) cons_file="${OPTARG}";;
+  c) cin_file="${OPTARG}";;
+  o) cout_file="${OPTARG}";;
+	\?) echo "usage: bash run_ashure.sh [-f|p|m|M|d|s|t|T|N|i|C|c|o]"; exit;;
+    esac
+done
+```
+
+Then I need to specify some paths and activate the environment:
+```
+export PATH=$PATH:/root/.local/bin/:
+export PATH=$PATH/app/lib/msi/bin/:/app/lib/ASHURE/spoa/build/bin/
+export PATH=$PATH/app/lib/ASHURE/src/:
+
+source activate ashure
+```
+And finally the rest of the script will create the config file and run the ashure with it.
+
+Note:
+To handle all the files I used the joker pattern to copy all the fastq files into a subfolder and reference it in the config file. (see Further comments)
+
 # Further comments
 #### Explaining the input_file_text
-The problem that I had with the jokers is that not only they where pointing to a character name but also to a compressed file in the server. This file was produced by the Modules and not when uploading multiple files in one .tar.gz file. What I needed then was only the character string but when the Module handles this string, it replaces the "\*" by "$" and bash do not like such expressions. Then I decided to change the character to one that does not interfere with the bash script and that is why I change it to "€". This character that is not probable to be used in any file name, then is changed back to "\*" to point to multiple files with the joker pattern.
+The problem that I had with the jokers is that not only they where pointing to a character name but also to a compressed file in the server. This file was produced by the Modules and not when uploading multiple files in one .tar.gz file. What I needed then was only the character string but when the Module handles this string, it replaces the "\*" by "$" and bash do not like such expressions. Then I decided to change the character to one that does not interfere with the bash script and that is why I change it to "€". This character that is not probable to be used in any file name, then is changed back to "\*" to point to multiple files with the joker pattern. See in the [bash script](https://github.com/adriantich/SLIM/blob/master/lib/bash_scripts/run_ashure.sh) the following lines to handle it:
+
+```
+# check if fastq_files has '$' in it
+if [[ ${fastq_files} == *'€'* ]]; then
+    echo "more than one fastq file"
+    # change the $ to a space
+    fastq_files=$(echo ${fastq_files} | sed 's/\€/\*/g')
+fi
+```
