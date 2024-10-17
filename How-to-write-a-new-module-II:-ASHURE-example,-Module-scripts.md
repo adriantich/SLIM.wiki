@@ -16,7 +16,7 @@ They both communicate to each other but the client part will be the one in charg
 For each Module, the client part will be held by two main scripts, a [js](https://github.com/adriantich/SLIM/blob/master/www/modules/ashure.js) and a [html](https://github.com/adriantich/SLIM/blob/master/www/modules/ashure.html) files. 
 
 ### JS file
-This file will handle the module parameters. However, you will see that usually this script is short and no many things seem to happen, this is because what you do in this script is to call a previous class that it's called Module into your new class and expand their content if needed. An example of it could be the dada2 module.
+This file will handle the module parameters. However, you will see that usually this script is short and no many things seem to happen, this is because what you do in this script is to call a previous class that it's called Module into your new class and expand their content if needed. An example of it could be the [dada2 module](https://github.com/adriantich/SLIM/blob/master/www/modules/DADA2.js) with the *by_lib* and *pool* elements.
 
 In this case you will see that nothing is added but I did some modifications indeen. However, as I found them useful for future modules I added them to the source script for this class, [module.js](https://github.com/adriantich/SLIM/blob/master/www/js/module.js). Here you can search for a new class name called input_file_text. This is a copy of the class input_file with the difference that instead of replacing "*" by "$", it does by "€". This change was needed for the bash script of ashure. (see more details at the end of the document)
 
