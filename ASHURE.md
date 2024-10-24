@@ -16,9 +16,9 @@ It runs the following steps:
 ### Main inputs
 * The fastq files to process. To be able to select multiple fastq at the same time, the shared pattern is needed. However, to have create such option, upload a tar.gz file with all the fasta files to process compressed in it.
 
-* Primers file (csv file). The expected structure of the primer csv must have the following columns:
+* [Primers file](https://github.com/BBaloglu/ASHURE/blob/master/demo/primers.csv) (csv file). The expected structure of the primer csv must have the following columns:
 
-    [fwd_id,fwd_sequence,rev_id,rev_sequence]
+    [fwd_id,fwd_seq,rev_id,rev_seq]
 
     fwd_id  = name of forward primer; 
     fwd_seq = sequence of forward primer; 
