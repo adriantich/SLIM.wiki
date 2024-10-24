@@ -3,9 +3,9 @@ It runs the following steps:
 
 1. Pseudo reference database generation (prfg)
 
-2. Concatamer identification (fgs)
+2. Concatamer identification (fgs)\*
 
-3. Consensus error correction (msa)
+3. Consensus error correction (msa)\*
 
 4. Primer identification (fpmr)
 
