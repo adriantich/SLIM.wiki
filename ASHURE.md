@@ -1,15 +1,17 @@
 This module integrates the full ASHURE pipeline.
 It runs the following steps:
 
-1. Pseudo reference database generation
+1. Pseudo reference database generation (prfg)
 
-2. Concatamer identification
+2. Concatamer identification (fgs)
 
-3. Consensus error correction
+3. Consensus error correction (msa)
 
-4. Primer identification
+4. Primer identification (fpmr)
 
-5. Cluster with OPTICS
+5. Cluster with OPTICS (clst)
+
+\* fgs and msa are meant to work only for raw reads with more than one concatamer
 
 ## Module interactions
 
@@ -24,6 +26,18 @@ It runs the following steps:
     fwd_seq = sequence of forward primer; 
     rev_id = name of reverse primer; 
     rev_seq = sequence of reverse primer
+#### Optional inputs
+* Reads length (prfg module): Min and max size allowed
+
+* Minimum cluster size (clst): Number of sequences from the centroid for multi-alignment
+
+* Threshold for making clusters to merge (clst)
+
+* Partitions to split the sequences for sweep (clst): during the clustering in each iteration a random set of sequence subsample is chosen for alignment. This subsample is taken from the poorest aligned sequences. This parameter will define how many partitions will be done to select the lowest quantile.
+
+* Size of sequence subsample (clst)
+
+* Iterations to run the clustering (clst)
 
 ### Main outputs
 * Consensus sequences.
