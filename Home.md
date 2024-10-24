@@ -18,6 +18,7 @@ In these pages you will find tutorials for beginners and programmers and details
   * Clustering vsearch
   * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
   * [SWARM v3](https://github.com/adriantich/SLIM/wiki/SWARM3-Module)
+  * [OPTICS](https://github.com/adriantich/SLIM/wiki/OPTICS)
 ### Demultiplexers
   * [Double Tag Demultiplexing (DTD)](https://github.com/adriantich/SLIM/wiki/Double-Tag-Demultiplexing-(DTD))
 ### Paired-end joiners
