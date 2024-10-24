@@ -1,4 +1,4 @@
-This module integrates the full clustering submodule (clst) from the ASHURE pipeline.
+This module integrates the clustering submodule (clst) from the ASHURE pipeline.
 It runs the following steps:
 
 ## Module interactions
