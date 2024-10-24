@@ -40,3 +40,4 @@ In these pages you will find tutorials for beginners and programmers and details
   * [Basic OTU filtering](https://github.com/adriantich/SLIM/wiki/OTU-filtering)
   * FASTA merging
   * FASTQ to FASTA
+  * [CHOPPER](https://github.com/adriantich/SLIM/wiki/CHOPPER)
