@@ -15,6 +15,9 @@ In these pages you will find tutorials for beginners and programmers and details
   * [MSI](https://github.com/adriantich/SLIM/wiki/MSI)
 ### ASVs inference / OTUs clustering
   * [DADA2](https://github.com/adriantich/SLIM/wiki/DADA2)
+  * Clustering vsearch
+  * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
+  * [SWARM v3](https://github.com/adriantich/SLIM/wiki/SWARM3-Module)
 ### Demultiplexers
   * [Double Tag Demultiplexing (DTD)](https://github.com/adriantich/SLIM/wiki/Double-Tag-Demultiplexing-(DTD))
 ### Paired-end joiners
@@ -23,10 +26,6 @@ In these pages you will find tutorials for beginners and programmers and details
   * [Mergepair vsearch](https://github.com/adriantich/SLIM/wiki/Mergepair-vsearch)
 ### Chimeras
   * [Chimera Vsearch](https://github.com/adriantich/SLIM/wiki/Chimera-Vsearch)
-### Clustering
-  * Clustering vsearch
-  * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
-  * [SWARM v3](https://github.com/adriantich/SLIM/wiki/SWARM3-Module)
 ### Post-clustering
   * [LULU post clustering](https://github.com/adriantich/SLIM/wiki/LULU-post-clustering-module)
 ### Assignment
