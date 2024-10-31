@@ -41,11 +41,10 @@ GGTGATCCTTCTGCAGGTTCACCTAC
 \*\*\*Only IUPAC characters are allowed.
 
 #### Optional inputs
-* Blast refdb (fasta file). If not given, blast doesn't run. (E)
 
 * Cluster minimum reads. (C)
 
-* Cd-hit clsuter threshold. (C)
+* Cd-hit cluster threshold. (C)
 
 * Primer max error. (D)
 
@@ -58,15 +57,7 @@ GGTGATCCTTCTGCAGGTTCACCTAC
 * Minimum aligned fraction of read to be included in cluster. (C)
 
 ### Output
-* bin.tsv (can only be downloaded if running Blast)
-
-* binres.tsv (can only be downloaded if running Blast)
-
-* results.fasta
-
-* results.tsv
-
-* running.stats.tsv
+* consensus. One fasta file for each sample with the consensus sequences.
 
 ## References
 * MSI repository: https://github.com/nunofonseca/msi?tab=readme-ov-file
