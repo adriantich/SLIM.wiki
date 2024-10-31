@@ -31,14 +31,14 @@ but keep always the file extension (.fastq)
 ```
 
 
-* Primers file. This fasta file requires the first sequence to be the forward primer and the second the reverse as follows:
+* Primers file. This fasta file requires the first sequence \*\*\* to be the forward primer and the second the reverse as follows:
 ```
 >forward_primer
 GAACCTGGTTGATCCTGCCAGT
 >reverse_primer
 GGTGATCCTTCTGCAGGTTCACCTAC
 ```
-only IUPAC characters are allowed.
+\*\*\*Only IUPAC characters are allowed.
 
 #### Optional inputs
 * Blast refdb (fasta file). If not given, blast doesn't run. (E)
