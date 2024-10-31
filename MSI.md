@@ -10,14 +10,35 @@ D. Primer processing
 
 E. Classification
 
+However in the Module implemented in SLIM, only the steps A, B and C are processed to obtain the centroids for each sample.
+
 This steps are mentioned in Optional inputs as to which they are referred to.
 
 ## Module interactions
 
 ### Main inputs
-* Input fastq file
+* Input fastq file. If multiple fastq files are about to be run, type manually the shared pattern among the file names changing the unique part of the name with an \*.
+```
+i.e. for the files 
 
-* [Metadata file](https://github.com/nunofonseca/msi/blob/master/tests/metadata/metadata1.tsv). click to see example. 
+sample_001.fastq sample_002.fastq 
+
+you can use:
+
+sample_00*.fastq or sample*.fastq or sample_0*.fastq
+
+but keep always the file extension (.fastq)
+```
+
+
+* Primers file. This fasta file requires the first sequence to be the forward primer and the second the reverse as follows:
+```
+>forward_primer
+GAACCTGGTTGATCCTGCCAGT
+>reverse_primer
+GGTGATCCTTCTGCAGGTTCACCTAC
+```
+only IUPAC characters are allowed.
 
 #### Optional inputs
 * Blast refdb (fasta file). If not given, blast doesn't run. (E)
