@@ -10,30 +10,38 @@ In these pages you will find tutorials for beginners and programmers and details
 
 ## List of the modules:
 
-### Full pipeline
-  * [ASHURE](https://github.com/adriantich/SLIM/wiki/ASHURE)
-  * [MSI](https://github.com/adriantich/SLIM/wiki/MSI)
+### Demultiplexing / sample grouping
+* [Double Tag Demultiplexing (DTD)](https://github.com/adriantich/SLIM/blob/master/man/sections/DTD.md)
+* [Wildcard creator](https://github.com/adriantich/SLIM/blob/master/man/sections/wildcard_creator.md)
+
+### Paired-end joiners
+  * [Pandaseq joining](https://github.com/adriantich/SLIM/wiki/Pandaseq-module)
+  * [Casper](https://github.com/adriantich/SLIM/wiki/Casper)
+  * [Mergepair vsearch](https://github.com/adriantich/SLIM/wiki/Mergepair-vsearch)
+  
+### Chimeras
+  * [Chimera Vsearch](https://github.com/adriantich/SLIM/wiki/Chimera-Vsearch)
+
 ### ASVs inference / OTUs clustering
   * [DADA2](https://github.com/adriantich/SLIM/wiki/DADA2)
   * Clustering vsearch
   * [SWARM v2](https://github.com/adriantich/SLIM/wiki/Swarm-module)
   * [SWARM v3](https://github.com/adriantich/SLIM/wiki/SWARM3-Module)
   * [OPTICS](https://github.com/adriantich/SLIM/wiki/OPTICS)
-### Demultiplexers
-  * [Double Tag Demultiplexing (DTD)](https://github.com/adriantich/SLIM/wiki/Double-Tag-Demultiplexing-(DTD))
-### Paired-end joiners
-  * [Pandaseq joining](https://github.com/adriantich/SLIM/wiki/Pandaseq-module)
-  * [Casper](https://github.com/adriantich/SLIM/wiki/Casper)
-  * [Mergepair vsearch](https://github.com/adriantich/SLIM/wiki/Mergepair-vsearch)
-### Chimeras
-  * [Chimera Vsearch](https://github.com/adriantich/SLIM/wiki/Chimera-Vsearch)
-### Post-clustering
-  * [LULU post clustering](https://github.com/adriantich/SLIM/wiki/LULU-post-clustering-module)
+
 ### Assignment
   * [fasta - vsearch](https://github.com/adriantich/SLIM/wiki/Fasta-assignment---Vsearch)
   * [OTU table - vsearch](https://github.com/adriantich/SLIM/wiki/OTU-table-assignment-Vsearch)
   * [OTU/ASV table - IDTAXA](https://github.com/adriantich/SLIM/wiki/OTU---IDTAXA-classifier)
   * [FASTA - IDTAXA](https://github.com/adriantich/SLIM/wiki/FASTA-IDTAXA-classifier)
+
+### Post-processing
+  * [LULU post clustering](https://github.com/adriantich/SLIM/wiki/LULU-post-clustering-module)
+
+### Nanopore pipeline
+  * [ASHURE](https://github.com/adriantich/SLIM/wiki/ASHURE)
+  * [MSI](https://github.com/adriantich/SLIM/wiki/MSI)
+  
 ### Utils
   * [Dereplication](https://github.com/adriantich/SLIM/wiki/Fasta-dereplication)
   * Basic FASTA filtering
